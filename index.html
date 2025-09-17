@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link href="https://fonts.googleapis.com/css2?family=Lobster+Two&display=swap"
+rel="stylesheet">
+ <title>Font Delivery Example</title>
+ <style>
+ body {
+   font-family: 'Lobster Two', cursive;
+   background-color:#F0E68C;  
+   color:#2E8B57;  
+ }
+
+ h1 {
+   font-size: 60px;       
+   text-align: center;
+   text-transform: uppercase;  
+   letter-spacing: 3px;   
+ }
+
+ p {
+   font-size: 28px;       
+   text-align: center;
+   line-height: 1.5;      
+ }
+ </style>
+</head>
+<body>
+ <h1>Welcome to My Web Page</h1>
+ <p>Hello, I am Manikanta. This webpage is part of my Web Technologies assignment. 
+ I selected a khaki background with sea green text to give the page a simple yet elegant look.</p>
+
+ <footer>
+ <p>Last updated:
+ <span id="lastModified"></span>
+ </p>
+ </footer>
+ <script type="text/javascript">
+ var x = document.lastModified;
+ document.getElementById('lastModified').textContent = x;
+ </script>
+</body>
+</html>
